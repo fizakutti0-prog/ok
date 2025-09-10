@@ -1,0 +1,9 @@
+This is the pic folder where you can add images.
+
+To use the automatic image cycling feature:
+1. Add your images to this folder (JPG, PNG, GIF, WEBP formats supported)
+2. Click the "Pic" button (image icon) in the chat interface
+3. The system will automatically cycle through images one by one
+4. Once all images are used, it will start over from the beginning
+
+Simply add your image files here and the chat will be able to send them automatically!
